@@ -1,0 +1,53 @@
+1. BY USING ESCAPE SEQUENCE
+public class Main
+{
+	public static void main(String[] args) {
+		System.out.println("NGP \"CS\" batch");
+		}
+	}
+
+2.UNIT DIGIT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int a=obj.nextInt();
+		System.out.println(a%10);
+		}
+	}
+
+3.GET FLOAT INPUT FROM USER NAD PRINT IT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    float a=obj.nextFloat();
+		System.out.println(a);
+		}
+	}
+
+4.GET FLOAT VALUE FROM USER AND PRINT ONLY 2 DIGITS AFTER DECIMAL
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    float a=obj.nextFloat();
+		System.out.printf("%.2f",a);
+		}
+	}
+
+5.TO GET CHARACTER INPUT FROM USER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    char a=obj.next().charAt(3);
+		System.out.print(a);
+		}
+	}
+
+
