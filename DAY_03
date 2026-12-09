@@ -27,3 +27,79 @@ public class Main
 	}
 }
 
+3.NUMBER OF DIGITS IN NUMBER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int i=0;
+		while(n!=0)
+		{
+		    n=n/10;
+		    i++;
+		}
+		System.out.println("No of Digits :"+i);
+	}
+}
+
+
+
+reverse using while loop
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int rev=0,d;
+		while(n!=0)
+		{
+		    d=n%10;
+		   rev=(rev*10) + d;
+		    n=n/10;
+		}
+		System.out.println(rev);
+	}
+}
+
+sum using while loop
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int rev=0,d;
+		while(n!=0)
+		{
+		    d=n%10;
+		   rev=rev + d;
+		    n=n/10;
+		}
+		System.out.println(rev);
+	}
+}
+
+count number of digits in numbers using while loop
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int s = sc.nextInt();
+		int d,count=0;
+		while(n!=0)
+		{
+		     d=n%10;
+		     if(d==s){
+		        count++;
+		    }
+		    n=n/10;
+		}
+		System.out.println(count);
+	}
+}
