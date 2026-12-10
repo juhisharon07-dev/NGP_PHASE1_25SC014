@@ -4,6 +4,103 @@ public class Main
 	public static void main(String[] args) {
 	    Scanner sc = new Scanner(System.in);
 	    int n=sc.nextInt();
+	    int c=0,d;
+	    while(n!=0)
+	    {
+	        d=n%10;
+	        if(d==2||d==3||d==5||d==7)
+	        c++;
+	        n=n/10;
+	    }
+	    System.out.print(c);
+
+	}
+}
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int c=0;
+	    for(int i=2;i<=n/2;i++){
+	        if(n%i==0){
+	        c++;
+	        System.out.println("Not a prime Number");
+	        break;}
+	         }
+	        if(c==0)
+	        System.out.println("prime Number");
+	}
+}
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int m=sc.nextInt();
+	    for(int j=n;j<=m;j++){
+	         int c=0;
+	    for(int i=2;i<=j/2;i++){
+	       
+	        if(j%i==0){
+	        c++;
+	        break;
+	        }
+	         }
+	        if(c==0)
+	        System.out.println(j+" ");
+	    }
+	}
+}
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int d=0;
+	    for(int i=1;i<n;i++){
+	        if(n%i==0)
+	        d=d+i;
+	    }
+	    if(d==n)
+	        System.out.println("perfect Number");
+	    else
+	        System.out.println("not a perfect number");
+	  }
+	     
+}
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int temp=n,c=0,sum=0,d;
+	    while(n!=0){
+	    n=n/10;
+	    c++;}
+	    n=temp;
+	    while(n!=0){
+	    d=n%10;
+	    sum=sum+(int)Math.pow(d,c);
+	    n=n/10;}
+	    if(sum==temp)
+	    System.out.println("Armstrong Number");
+	    else
+	    System.out.println("Not an Armstrong Number");
+	}
+}
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n=sc.nextInt();
 	    int col,row;
 	    for(row=0;row<n;row++,System.out.println()){
 	            for(col=0;col<n;col++)
