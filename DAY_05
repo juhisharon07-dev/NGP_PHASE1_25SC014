@@ -7,7 +7,7 @@ public class Main
 	    int col,row;
 	    for(row=0;row<n;row++,System.out.println()){
 	            for(col=0;col<n;col++){
-	           C
+	            if(row==0||row==n-1||col==0||col==n-1)
 	            System.out.print("*");
 	            else
 	            System.out.print(" ");
@@ -85,14 +85,17 @@ organized in a systematic manner.
 and access this data efficiently, it must be arranged in an organized way.  
 • The method of organizing and managing data in memory is called a Data 
 Structure. 
+
 DEFINITION: 
 A Data Structure is a way of organizing, storing, and managing data in memory 
 so that it can be accessed and modified efficiently. 
 Array 
 The most basic and widely used data structure is the Array. 
+
 WHAT IS AN ARRAY?
 An array is a collection of elements of the same data type stored in 
 contiguous memory locations.
+
 SCALAR VARIABLE:
 A scalar variable can store only one value. 
 int n; 
@@ -112,6 +115,7 @@ Array
 int a[]=new int[5]; 
 One character 
 Stores 5 integer values using a single variable name.
+
 ADVANTAGES OF ARRAY:
 1. Stores multiple values using one variable name.  
 2. Memory is allocated continuously.  
@@ -119,3 +123,24 @@ ADVANTAGES OF ARRAY:
 4. Reduces the number of variables.  
 Syntax: 
 datatype arrayname[]=new datatype[];
+
+WHY INDEX VALUE IS STARTING FROM 0?
+we have to place the first element in base address if we started 
+with one we cant allocate the place for final elenment 
+FORMULA:
+base address + index value * size of data type
+
+PRINT ARRAY ELEMENTS:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int arr[]=new int[n]; //
+	    for(int i=0;i<n;i++)
+	    arr[i]=sc.nextInt();
+	    for(int i=0;i<n;i++)
+	    System.out.print(arr[i]+" ");
+	}
+}
