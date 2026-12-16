@@ -1,0 +1,73 @@
+SIMPLE INTREST USING CONSTRUCTOR:-
+import java.util.*;
+class Main {
+    int p, n, r;
+
+    Main(int p, int n, int r) {
+        this.p = p;
+        this.n = n;
+        this.r = r;
+        double si = (p*n*r) / 100.0;
+        System.out.println("SI = "+ si);
+    }
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int p = obj.nextInt();
+        int n = obj.nextInt();
+        int r = obj.nextInt();
+        Main obj1 = new Main(p, n, r);
+    }
+}
+
+CUBE NUMBER
+import java.util.*;
+class Main 
+{ 
+    void ps()
+    {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=0;i<=n;i++){
+            if(i*i*i==n)
+            {
+                x=1;
+                System.out.print("Cube Number ");
+                break;
+            }
+        }
+    }
+        public static void main(String[]args){
+        Main sc2=new Main();
+        sc2.ps();
+        
+    }
+ 
+}
+
+SQUARE NUMBER
+import java.util.*;
+class Main 
+{ 
+    void ps()
+    {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=0;i<=n;i++){
+            if(i*i==n)
+            {
+                x=1;
+                System.out.print("Square Number ");
+                break;
+            }
+        }
+    }
+        public static void main(String[]args){
+        Main sc2=new Main();
+        sc2.ps();
+        
+    }
+ 
+}
