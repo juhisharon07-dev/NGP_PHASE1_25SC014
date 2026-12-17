@@ -1,0 +1,122 @@
+1. SINGLE INHERITANCE:-
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        Father f=new Father(); //both Father and Grandfather class can be accessed
+        Grandfather g= new Grandfather(); //only Grandfather class can be accessed
+        g.gen1();
+        f.gen1();
+        f.gen2();
+    }
+}
+
+2. MULTILEVEL INHERITANCE:-
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        son s=new son(); // all three class can be accessed
+        Father f=new Father(); //Father and Grandfather class can be accessed
+        Grandfather g= new Grandfather(); //only Grandfather class can be accessed
+        s.gen1();
+        s.gen2();
+        s.gen3();
+    }
+}
+
+3. HIERARCHICAL INHERITANCE:-
+class Father{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Daughter extends Father{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        System.out.println("---Son Properties---");
+        Son s=new Son();
+        s.gen1();
+        s.gen3();
+        System.out.println("---Daughter Properties---");
+        Daughter d=new Daughter();
+        d.gen1();
+        d.gen2();
+        System.out.println("---Father Properties---");
+        Father f=new Father();
+        f.gen1();
+    }
+}
+
+4. HYBRID INHERITANCE:-
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Mother extends Father{
+    void gen4(){
+        System.out.println("Platinum");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        System.out.println("---Son Properties---"); //Son,Father,Grandfather class can be accessed
+        Son s=new Son();
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("---Father Properties---"); //Father and son class can be accessed
+        Father f=new Father();
+        f.gen1();
+        f.gen2();
+        System.out.println("---Grandfather Properties---"); //only Grandfather can be accessed
+        Grandfather g=new Grandfather();
+        g.gen1();
+        System.out.println("---Mother Properties---"); //Father,Mother can be accessed since Father is a subclass of Grandfather  
+        Mother m=new Mother();                           Mother can access Grandfather aswell
+        m.gen4();
+        m.gen2();
+        m.gen1();
+    }
+}
